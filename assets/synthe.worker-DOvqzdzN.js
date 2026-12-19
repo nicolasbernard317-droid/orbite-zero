@@ -1,4 +1,6 @@
-(function(){let e=22050,t={"musique-titre":{tempo:90,accords:[`Am`,`F`,`C`,`G`,`Am`,`F`,`Em`,`E`],melodie:`E5:4 A5:4 | G5:4 F5:4 | E5:4 G5:4 | D5:8 | C5:4 E5:4 | A5:4 G5:2 F5:2 | G5:4 B4:4 | G#4:8`,volumeLead:.16,volumePad:.11,basse:`longue`,arpege:!0,batterie:`legere`},"musique-secteur1":{tempo:118,accords:[`Am`,`F`,`C`,`G`,`Am`,`F`,`G`,`E`,`F`,`G`,`Am`,`C`,`F`,`G`,`Am`,`E`],melodie:`
+(function(){let e=22050,t={"musique-boss":{tempo:138,accords:[`Am`,`Am`,`F`,`E`,`Dm`,`Am`,`G`,`E`],melodie:`
+    A4:2 C5:2 E5:2 A5:2 | G#5:3 E5:1 B4:4 | C5:2 F5:2 A5:2 C6:2 | B5:4 G#5:4 |
+    D5:2 F5:2 A5:2 D6:2 | C6:3 B5:1 A5:4 | B5:2 G5:2 D5:2 B4:2 | E5:2 G#5:2 B5:2 E6:2`,volumeLead:.15,volumePad:.07,basse:`roulante`,arpege:!0,batterie:`pleine`},"musique-titre":{tempo:90,accords:[`Am`,`F`,`C`,`G`,`Am`,`F`,`Em`,`E`],melodie:`E5:4 A5:4 | G5:4 F5:4 | E5:4 G5:4 | D5:8 | C5:4 E5:4 | A5:4 G5:2 F5:2 | G5:4 B4:4 | G#4:8`,volumeLead:.16,volumePad:.11,basse:`longue`,arpege:!0,batterie:`legere`},"musique-secteur1":{tempo:118,accords:[`Am`,`F`,`C`,`G`,`Am`,`F`,`G`,`E`,`F`,`G`,`Am`,`C`,`F`,`G`,`Am`,`E`],melodie:`
     E5:3 D5:1 C5:2 E5:2 | F5:3 E5:1 C5:4 | G5:3 F5:1 E5:2 C5:2 | D5:6 R:2 |
     E5:3 D5:1 C5:2 A4:2 | C5:2 F5:2 A5:3 G5:1 | G5:3 F5:1 D5:2 B4:2 | E5:6 R:2 |
     A5:2 G5:2 F5:2 E5:2 | D5:2 E5:2 G5:4 | A5:3 G5:1 E5:2 C5:2 | D5:2 E5:2 G5:2 C6:2 |
